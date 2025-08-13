@@ -1,0 +1,28 @@
+.course-item{
+    background-color: rgb(77, 77, 77);
+    padding: 1rem;
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    border-radius: 1rem;
+    max-width: 25rem;
+    font-size: 14px;
+}   
+.title{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    border-bottom: 1px solid black;
+    padding-bottom: 8px;
+    font-size: 18px
+}
+
+button{
+    max-width: 5rem;
+    margin-top: 1rem;
+    border-radius: 1rem;
+}
+
+p{
+    margin: 0.2rem;
+}

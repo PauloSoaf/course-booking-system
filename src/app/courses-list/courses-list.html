@@ -1,0 +1,12 @@
+<h2>{{title}}</h2>
+<div class="course-item">
+    <div class="title">
+        <img width="60" [src]="courses[0].image">
+        <h3>{{courses[0].title}}</h3>
+    </div>
+    <p>Price: {{courses[0].price}}</p>
+    <p>description: {{courses[0].description}}</p>
+    <p>Date: {{courses[0].date}}</p>
+    <p [hidden]="!courses[0].soldOut" ngStyle="{color: red;}">Sold out</p>
+    <button (click)="viewDetails(courses[0].title)">View details</button>
+</div>
